@@ -52,15 +52,15 @@ if (window.gsap && !reduceMotion) {
   );
 
   gsap.fromTo(
-    ".market-console",
+    ".capability-board",
     { autoAlpha: 0, y: 34, rotateX: 7, transformPerspective: 900 },
     { autoAlpha: 1, y: 0, rotateX: 0, duration: 1.1, delay: 0.18 },
   );
 
   gsap.fromTo(
-    ".website-preview, .knowledge-feed .feed-card",
+    ".capability-grid article, .capability-strip span",
     { autoAlpha: 0, y: 26 },
-    { autoAlpha: 1, y: 0, stagger: 0.08, duration: 0.8, delay: 0.45 },
+    { autoAlpha: 1, y: 0, stagger: 0.06, duration: 0.65, delay: 0.28 },
   );
 
   const revealTargets = document.querySelectorAll(
@@ -69,10 +69,10 @@ if (window.gsap && !reduceMotion) {
       ".concern-board article",
       ".knowledge-pipeline",
       ".evidence-shot",
-      ".market-source-panel",
-      ".market-stage",
-      ".market-output-panel",
-      ".market-pipeline span",
+      ".market-operating-model",
+      ".model-column",
+      ".model-center",
+      ".model-principles span",
       ".security-stack div",
       ".deal-track span",
       ".deal-core",
@@ -83,7 +83,7 @@ if (window.gsap && !reduceMotion) {
       ".workspace-mini figure",
       ".comparison-row",
       ".roadmap-board article",
-      ".requirements-strip span",
+      ".next-step-panel",
     ].join(", "),
   );
 
