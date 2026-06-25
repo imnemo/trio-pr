@@ -1035,25 +1035,33 @@ h3 {
 
 .workspace-board {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(300px, 0.9fr);
-  gap: 18px;
+  grid-template-columns: 1fr;
+  gap: 16px;
 }
 
 .workspace-board > .wide img {
-  height: 530px;
-  object-fit: cover;
-  object-position: top left;
+  height: 300px;
+  padding: 10px;
+  object-fit: contain;
+  object-position: center;
 }
 
 .workspace-mini {
   display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 
 .workspace-mini img {
-  height: 150px;
-  object-fit: cover;
-  object-position: top left;
+  height: 250px;
+  padding: 10px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.workspace-mini figcaption {
+  min-height: 58px;
+  line-height: 1.55;
 }
 
 .comparison-board {
@@ -1329,12 +1337,14 @@ h3 {
   .deal-track,
   .deal-panels,
   .roadmap-board,
+  .workspace-mini,
   .two-up {
     grid-template-columns: 1fr;
   }
 
   .knowledge-shot img,
   .workspace-board > .wide img,
+  .workspace-mini img,
   .evidence-shot.wide img {
     height: auto;
   }
