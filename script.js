@@ -25,8 +25,8 @@ const slideObserver = new IntersectionObserver(
     if (visible) setActiveSlide(visible.target);
   },
   {
-    rootMargin: "-26% 0px -54% 0px",
-    threshold: [0.16, 0.32, 0.58],
+    rootMargin: "-28% 0px -52% 0px",
+    threshold: [0.18, 0.34, 0.62],
   },
 );
 
@@ -34,73 +34,121 @@ slides.forEach((slide) => slideObserver.observe(slide));
 if (slides[0]) setActiveSlide(slides[0]);
 
 if (window.gsap && !reduceMotion) {
+  const hasScrollTrigger = Boolean(window.ScrollTrigger);
+  if (hasScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+  }
+
   gsap.defaults({
     ease: "expo.out",
-    duration: 0.9,
+    duration: 1,
   });
 
   gsap.fromTo(
     ".deck-header",
-    { autoAlpha: 0, y: -18, scale: 0.98 },
-    { autoAlpha: 1, y: 0, scale: 1, duration: 0.8 },
+    { autoAlpha: 0, y: -22, scale: 0.97 },
+    { autoAlpha: 1, y: 0, scale: 1, duration: 0.85 },
   );
 
   gsap.fromTo(
     ".cover-copy > *, .slide-kicker",
-    { autoAlpha: 0, y: 28 },
-    { autoAlpha: 1, y: 0, stagger: 0.1, duration: 0.95, delay: 0.08 },
+    { autoAlpha: 0, y: 42 },
+    { autoAlpha: 1, y: 0, stagger: 0.12, duration: 1.05, delay: 0.06 },
   );
 
   gsap.fromTo(
     ".capability-board",
-    { autoAlpha: 0, y: 34, rotateX: 7, transformPerspective: 900 },
-    { autoAlpha: 1, y: 0, rotateX: 0, duration: 1.1, delay: 0.18 },
+    { autoAlpha: 0, y: 72, rotateX: 10, transformPerspective: 1100 },
+    { autoAlpha: 1, y: 0, rotateX: 0, duration: 1.25, delay: 0.18 },
   );
 
   gsap.fromTo(
     ".capability-grid article, .capability-strip span",
-    { autoAlpha: 0, y: 26 },
-    { autoAlpha: 1, y: 0, stagger: 0.06, duration: 0.65, delay: 0.28 },
+    { autoAlpha: 0, y: 32 },
+    { autoAlpha: 1, y: 0, stagger: 0.055, duration: 0.75, delay: 0.42 },
   );
 
-  const revealTargets = document.querySelectorAll(
-    [
-      ".slide-head",
-      ".concern-board article",
-      ".knowledge-pipeline",
-      ".evidence-shot",
-      ".market-operating-model",
-      ".model-column",
-      ".model-center",
-      ".model-principles span",
-      ".security-stack div",
-      ".deal-track span",
-      ".deal-core",
-      ".deal-panels article",
-      ".two-up article",
-      ".arch-row",
-      ".architecture-board aside",
-      ".workspace-mini figure",
-      ".comparison-row",
-      ".roadmap-board article",
-      ".next-step-panel",
-    ].join(", "),
-  );
+  if (hasScrollTrigger) {
+    gsap.utils.toArray(".evidence-shot img").forEach((image) => {
+      gsap.fromTo(
+        image,
+        { scale: 0.92, autoAlpha: 0.72 },
+        {
+          scale: 1,
+          autoAlpha: 1,
+          ease: "none",
+          scrollTrigger: {
+            trigger: image,
+            start: "top 92%",
+            end: "bottom 34%",
+            scrub: 0.65,
+          },
+        },
+      );
+    });
 
-  const revealObserver = new IntersectionObserver(
-    (entries, observer) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
+    gsap.utils.toArray(".slide-head span").forEach((copy) => {
+      gsap.fromTo(
+        copy,
+        { autoAlpha: 0.32, y: 18 },
+        {
+          autoAlpha: 1,
+          y: 0,
+          ease: "none",
+          scrollTrigger: {
+            trigger: copy,
+            start: "top 84%",
+            end: "top 46%",
+            scrub: 0.7,
+          },
+        },
+      );
+    });
+
+    gsap.utils.toArray(".roadmap-board article").forEach((card, index) => {
+      gsap.fromTo(
+        card,
+        { y: 64 + index * 18, scale: 0.94, autoAlpha: 0.5 },
+        {
+          y: 0,
+          scale: 1,
+          autoAlpha: 1,
+          ease: "none",
+          scrollTrigger: {
+            trigger: card,
+            start: "top 92%",
+            end: "top 52%",
+            scrub: 0.8,
+          },
+        },
+      );
+    });
+
+    ScrollTrigger.matchMedia({
+      "(min-width: 1000px)": () => {
+        ScrollTrigger.create({
+          trigger: "#slide-09",
+          start: "top 14%",
+          end: "bottom 62%",
+          pin: "#slide-09 .slide-head",
+          pinSpacing: false,
+        });
+
         gsap.fromTo(
-          entry.target,
-          { autoAlpha: 0, y: 30 },
-          { autoAlpha: 1, y: 0, duration: 0.78 },
+          "#slide-09 .comparison-board",
+          { y: 80 },
+          {
+            y: 0,
+            ease: "none",
+            scrollTrigger: {
+              trigger: "#slide-09",
+              start: "top 56%",
+              end: "bottom 55%",
+              scrub: true,
+            },
+          },
         );
-        observer.unobserve(entry.target);
-      });
-    },
-    { rootMargin: "0px 0px -14% 0px", threshold: 0.12 },
-  );
-
-  revealTargets.forEach((target) => revealObserver.observe(target));
+      },
+    });
+  }
 }
