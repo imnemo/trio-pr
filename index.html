@@ -3,557 +3,490 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Trio × 深圳科晶智达交流材料</title>
+    <meta
+      name="description"
+      content="Trio 面向深圳科晶智达的交流简报：从产品知识库和内部问答切入，逐步打通 CRM、订单、销售到交付闭环。"
+    />
+    <title>Trio × 深圳科晶智达｜交流简报</title>
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2927'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='32' font-weight='700' fill='white'%3ET%3C/text%3E%3C/svg%3E"
+      type="image/svg+xml"
+      href="./assets/favicon.svg"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="topbar">
-      <a class="brand" href="#hero" aria-label="返回顶部">
+    <a class="skip-link" href="#content">跳到正文</a>
+
+    <header class="deck-header">
+      <a class="brand" href="#slide-01" aria-label="Trio briefing cover">
         <span class="brand-mark">T</span>
         <span>
           <strong>Trio</strong>
-          <em>人机协作企业平台</em>
+          <small>科晶智达交流简报</small>
         </span>
       </a>
-      <nav class="topnav" aria-label="页面导航">
-        <a href="#focus">关注点</a>
-        <a href="#knowledge">知识库</a>
-        <a href="#security">安全权限</a>
-        <a href="#loop">业务闭环</a>
-        <a href="#architecture">底层架构</a>
-        <a href="#roadmap">落地路线</a>
+      <nav class="deck-nav" aria-label="简报章节">
+        <a href="#slide-02">关注点</a>
+        <a href="#slide-03">知识库</a>
+        <a href="#slide-04">市场侧</a>
+        <a href="#slide-05">安全权限</a>
+        <a href="#slide-06">业务闭环</a>
+        <a href="#slide-07">平台架构</a>
+        <a href="#slide-10">落地路线</a>
       </nav>
+      <div class="deck-meta">Briefing / 2026.06</div>
     </header>
 
-    <main>
-      <section id="hero" class="hero section">
-        <div class="hero-copy">
-          <p class="eyebrow">Trio × 深圳科晶智达</p>
-          <h1>面向研发制造企业的安全可控人机协作平台</h1>
-          <p class="lead">
-            从产品知识库与内部问答切入，逐步打通 CRM、订单、销售到交付闭环，
-            让企业知识、业务系统和智能助手在同一套权限、流程和证据链中协作。
-          </p>
-        </div>
+    <main id="content" class="deck">
+      <section id="slide-01" class="slide cover-slide" data-slide="01">
+        <div class="slide-kicker">Trio × 深圳科晶智达</div>
+        <div class="cover-grid">
+          <div class="cover-copy">
+            <h1>面向研发制造企业的安全可控人机协作平台</h1>
+            <p>
+              从产品知识库与内部问答切入，逐步打通 CRM、订单、销售到交付闭环，
+              让企业知识、业务系统和智能助手在同一套权限、流程和证据链中协作。
+            </p>
+          </div>
 
-        <div class="hero-panel" aria-label="销售到交付闭环示意">
-          <div class="panel-label">销售到交付可信链路</div>
-          <div class="hero-system-map">
-            <svg viewBox="0 0 560 420" role="img" aria-label="Trio 业务链路示意">
-              <defs>
-                <marker id="arrow" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="6" markerHeight="6" orient="auto">
-                  <path d="M2 2 L10 6 L2 10 Z" fill="#9a6a38" />
-                </marker>
-              </defs>
-              <path class="map-rail" d="M95 92 C188 44 330 44 458 92" />
-              <path class="map-rail" d="M458 328 C330 376 188 376 95 328" />
-              <path class="map-flow" d="M96 112 C188 62 332 62 456 112 C524 146 524 274 456 308 C332 358 188 358 96 308 C28 274 28 146 96 112" />
-              <g class="map-core">
-                <rect x="198" y="158" width="164" height="104" rx="16" />
-                <text x="280" y="202" text-anchor="middle">Trio</text>
-                <text x="280" y="230" text-anchor="middle">统一事实与权限底座</text>
-              </g>
-              <g class="map-node" transform="translate(38 66)">
-                <rect width="132" height="62" rx="12" />
-                <text x="66" y="38" text-anchor="middle">产品知识</text>
-              </g>
-              <g class="map-node" transform="translate(214 38)">
-                <rect width="132" height="62" rx="12" />
-                <text x="66" y="38" text-anchor="middle">内部问答</text>
-              </g>
-              <g class="map-node" transform="translate(390 66)">
-                <rect width="132" height="62" rx="12" />
-                <text x="66" y="38" text-anchor="middle">CRM 商机</text>
-              </g>
-              <g class="map-node" transform="translate(390 292)">
-                <rect width="132" height="62" rx="12" />
-                <text x="66" y="38" text-anchor="middle">订单交付</text>
-              </g>
-              <g class="map-node" transform="translate(214 320)">
-                <rect width="132" height="62" rx="12" />
-                <text x="66" y="38" text-anchor="middle">售后案例</text>
-              </g>
-              <g class="map-node" transform="translate(38 292)">
-                <rect width="132" height="62" rx="12" />
-                <text x="66" y="38" text-anchor="middle">市场内容</text>
-              </g>
-            </svg>
-          </div>
-          <div class="panel-foot">
-            <span>权限控制</span>
-            <span>来源追溯</span>
-            <span>审计留痕</span>
-          </div>
+          <aside class="market-console" aria-label="知识库驱动的市场站点样张">
+            <div class="console-topbar">
+              <span></span><span></span><span></span>
+              <b>Knowledge-to-Market Studio</b>
+            </div>
+            <div class="console-stage">
+              <section class="website-preview" aria-label="官网重构样张">
+                <div class="preview-nav">
+                  <strong>KEJING</strong>
+                  <span>产品中心</span>
+                  <span>应用方案</span>
+                  <span>服务支持</span>
+                </div>
+                <div class="preview-hero">
+                  <p>官网重构样张</p>
+                  <h3>把产品资料变成销售能用、客户看得懂的市场内容</h3>
+                  <div class="preview-cta">
+                    <span>产品选型</span>
+                    <span>技术问答</span>
+                  </div>
+                </div>
+                <div class="preview-metrics">
+                  <span><b>12</b> 产品族</span>
+                  <span><b>86</b> FAQ</span>
+                  <span><b>24</b> 应用场景</span>
+                </div>
+              </section>
+
+              <section class="knowledge-feed" aria-label="知识库内容编排">
+                <div class="feed-card active">
+                  <small>事实源</small>
+                  <strong>产品参数 / 案例 / FAQ</strong>
+                </div>
+                <div class="feed-card">
+                  <small>生成</small>
+                  <strong>官网页面 / 销售话术 / 问答机器人</strong>
+                </div>
+                <div class="feed-card">
+                  <small>回流</small>
+                  <strong>客户问题沉淀为知识条目</strong>
+                </div>
+              </section>
+            </div>
+          </aside>
         </div>
       </section>
 
-      <section id="summary" class="section compact">
-        <div class="section-head">
-          <p class="eyebrow">一页结论</p>
-          <h2>先解决高频、可信、可落地的问题</h2>
-        </div>
-        <div class="summary-grid">
-          <article>
-            <span class="index">01</span>
-            <h3>不是先做大平台</h3>
-            <p>第一阶段聚焦产品知识库与内部问答，快速降低销售、技术支持、售后的重复沟通成本。</p>
-          </article>
-          <article>
-            <span class="index">02</span>
-            <h3>不是只做机器人</h3>
-            <p>机器人只是入口，底层必须是有权限、有版本、有来源、有审计的企业知识事实源。</p>
-          </article>
-          <article>
-            <span class="index">03</span>
-            <h3>不是推翻现有系统</h3>
-            <p>短期连接现有 CRM 与用友订单系统，长期按使用情况决定哪些能力迁入 Trio。</p>
-          </article>
-          <article>
-            <span class="index">04</span>
-            <h3>不是一次性交付</h3>
-            <p>基于底层引擎和平台套件持续扩展应用，支撑销售、交付、售后和市场侧迭代。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="focus" class="section">
-        <div class="section-head">
-          <p class="eyebrow">当前关注点</p>
+      <section id="slide-02" class="slide" data-slide="02">
+        <div class="slide-head">
+          <p>当前关注点</p>
           <h2>安全、知识、系统连通与持续迭代</h2>
-          <p>
-            科晶当前关注的不是单点工具能力，而是企业资料能否安全沉淀、业务系统能否连接、
-            以及上线后能否持续被维护和演进。
-          </p>
+          <span>核心不在于增加一个工具，而在于系统能否进入真实企业运行。</span>
         </div>
 
-        <div class="focus-grid">
+        <div class="concern-board">
           <article>
-            <div class="focus-icon">01</div>
+            <b>01</b>
             <h3>安全</h3>
-            <p>企业资料、客户信息、订单数据和技术知识必须在受控环境内使用。</p>
+            <p>资料、客户、订单和技术知识必须在受控环境内使用。</p>
           </article>
           <article>
-            <div class="focus-icon">02</div>
+            <b>02</b>
             <h3>权限</h3>
-            <p>团队、角色、资料和机器人需要按不同范围授权，不允许越权读取。</p>
+            <p>不同团队、角色、知识范围和机器人入口需要明确边界。</p>
           </article>
           <article>
-            <div class="focus-icon">03</div>
+            <b>03</b>
             <h3>知识库</h3>
-            <p>产品资料、技术文档、FAQ、维修案例和客户案例需要统一治理。</p>
+            <p>产品资料、FAQ、维修案例、客户案例需要统一治理。</p>
           </article>
           <article>
-            <div class="focus-icon">04</div>
+            <b>04</b>
             <h3>内部问答</h3>
-            <p>用机器人承接重复咨询，释放资深技术和售后人员的时间。</p>
+            <p>承接重复咨询，降低资深技术人员被反复打断的成本。</p>
           </article>
           <article>
-            <div class="focus-icon">05</div>
+            <b>05</b>
             <h3>CRM / 订单</h3>
-            <p>客户、商机、订单和交付状态需要连接，避免系统割裂。</p>
+            <p>客户、商机、订单和交付状态需要连通，避免系统割裂。</p>
           </article>
           <article>
-            <div class="focus-icon">06</div>
+            <b>06</b>
             <h3>市场侧</h3>
-            <p>官网、产品手册、展会材料和销售物料需要基于统一知识源持续输出。</p>
+            <p>官网、展会、手册、销售物料应基于同一知识源持续输出。</p>
           </article>
         </div>
       </section>
 
-      <section id="knowledge" class="section split">
-        <div class="section-copy">
-          <p class="eyebrow">第一阶段</p>
+      <section id="slide-03" class="slide split-slide" data-slide="03">
+        <div class="slide-head">
+          <p>第一阶段抓手</p>
           <h2>产品知识库 + 内部问答机器人</h2>
-          <p>
-            Trio 第一阶段以产品知识库为底座，接入内部问答机器人，优先解决销售、
-            售前技术支持和售后服务中的高频重复问题。
-          </p>
-          <ul class="check-list">
-            <li>产品手册、参数表、选型指南、技术文章统一沉淀。</li>
-            <li>FAQ、维修案例、客户案例和历史高质量问答持续补充。</li>
-            <li>机器人回答附来源，可追溯、可复核、可持续优化。</li>
-            <li>无法确定的问题进入人工确认和知识补全流程。</li>
-          </ul>
+          <span>机器人只是入口，真正的基础是产品知识事实源。</span>
         </div>
-        <div class="knowledge-diagram" aria-label="知识到问答的闭环">
-          <div class="diagram-title">
-            <strong>知识到问答的闭环</strong>
-            <span>Knowledge loop</span>
-          </div>
-          <div class="knowledge-grid">
-            <div class="source-stack">
+
+        <div class="briefing-split">
+          <div class="knowledge-pipeline">
+            <div class="pipe-column sources">
+              <h3>输入</h3>
               <span>产品手册</span>
-              <span>技术文章</span>
+              <span>参数表</span>
               <span>FAQ</span>
               <span>维修案例</span>
               <span>历史问答</span>
             </div>
-            <div class="knowledge-core">
-              <div class="core-ring">知识库治理</div>
-              <small>版本 · 来源 · 权限 · 审计</small>
+            <div class="pipe-core">
+              <div class="core-disc">知识库治理</div>
+              <p>来源引用 / 版本管理 / 权限范围 / 审计留痕</p>
             </div>
-            <div class="output-stack">
+            <div class="pipe-column outputs">
+              <h3>输出</h3>
               <span>销售问答</span>
               <span>技术支持</span>
               <span>售后助手</span>
               <span>市场内容</span>
             </div>
+            <div class="pipe-feedback">使用反馈与人工确认持续反哺知识库</div>
           </div>
-          <div class="feedback-strip">使用反馈与人工确认持续反哺知识库</div>
+
+          <figure class="evidence-shot annotated knowledge-shot">
+            <img src="./assets/screenshots/knowledge-permission-drawer.png" alt="Trio 知识库权限配置界面" />
+            <figcaption>知识库作为产品资料和高频问答的治理入口，不只是文件夹。</figcaption>
+            <span class="pin pin-a">文档级权限</span>
+            <span class="pin pin-b">路径规则</span>
+            <span class="pin pin-c">Git 集成</span>
+          </figure>
         </div>
       </section>
 
-      <section id="security" class="section">
-        <div class="section-head">
-          <p class="eyebrow">安全与权限</p>
+      <section id="slide-04" class="slide split-slide market-slide" data-slide="04">
+        <div class="slide-head">
+          <p>市场侧价值</p>
+          <h2>知识库不是后台资产，也能驱动官网与销售内容</h2>
+          <span>当产品资料、应用场景、客户问题和交付案例被结构化，市场侧可以持续产出更准确的内容。</span>
+        </div>
+
+        <div class="briefing-split market-split">
+          <div class="content-factory" aria-label="知识到市场内容流程">
+            <div class="factory-source">
+              <b>Trio 知识事实源</b>
+              <span>产品参数</span>
+              <span>技术问答</span>
+              <span>应用案例</span>
+              <span>售后反馈</span>
+            </div>
+            <div class="factory-core">
+              <small>Content Engine</small>
+              <strong>结构化编排</strong>
+              <p>统一引用、权限边界、版本追踪和人工确认。</p>
+            </div>
+            <div class="factory-output">
+              <b>市场侧产物</b>
+              <span>官网产品页</span>
+              <span>展会物料</span>
+              <span>销售问答卡片</span>
+              <span>行业方案页</span>
+            </div>
+          </div>
+
+          <div class="site-shot" aria-label="市场站点样张">
+            <div class="site-window">
+              <header>
+                <strong>科晶产品中心</strong>
+                <span>智能选型</span>
+                <span>应用方案</span>
+                <span>技术支持</span>
+              </header>
+              <div class="site-body">
+                <div>
+                  <small>Application Scenario</small>
+                  <h3>实验室设备选型与技术问答一体化</h3>
+                  <p>产品参数、应用行业、常见问题与交付案例同源管理，市场页面和内部助手使用同一套事实。</p>
+                </div>
+                <aside>
+                  <b>AI 问答</b>
+                  <p>“这款设备适合哪些材料体系？”</p>
+                  <span>回答引用 3 条产品知识与 1 个交付案例</span>
+                </aside>
+              </div>
+              <div class="site-grid">
+                <span>产品参数</span>
+                <span>应用行业</span>
+                <span>售后 FAQ</span>
+                <span>案例引用</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="slide-05" class="slide split-slide" data-slide="05">
+        <div class="slide-head">
+          <p>安全与权限模型</p>
           <h2>AI 只能在授权边界内工作</h2>
-          <p>
-            Trio 以身份、组织、角色、应用和资源为核心建立权限体系。
-            不同团队、不同岗位、不同机器人只能访问被授权的知识范围和业务对象。
-          </p>
+          <span>不同团队、岗位、机器人只能访问被授权的知识范围和业务对象。</span>
         </div>
 
-        <div class="security-grid">
-          <article class="model-card">
-            <h3>权限链路</h3>
-            <div class="permission-lattice" aria-label="权限链路">
-              <div class="permission-step">
-                <strong>主体</strong>
-                <span>用户 / 团队 / 角色</span>
-              </div>
-              <div class="permission-step">
-                <strong>应用</strong>
-                <span>知识库 / CRM / 订单</span>
-              </div>
-              <div class="permission-step">
-                <strong>资源</strong>
-                <span>文档 / 客户 / 记录</span>
-              </div>
-              <div class="permission-step">
-                <strong>策略</strong>
-                <span>行权限 / 列权限</span>
-              </div>
-              <div class="permission-step">
-                <strong>审计</strong>
-                <span>操作留痕 / 来源追溯</span>
-              </div>
+        <div class="briefing-split">
+          <div class="security-stack" aria-label="权限链路">
+            <div>
+              <b>主体</b>
+              <span>用户 / 团队 / 角色 / 虚拟组</span>
             </div>
-          </article>
-          <article class="model-card">
-            <h3>知识库控制</h3>
-            <p>支持用户、角色、部门、组织单元、虚拟组等多颗粒度授权，知识库、文档、路径和分享入口均可控。</p>
-          </article>
-          <article class="model-card">
-            <h3>机器人隔离</h3>
-            <p>可为销售、技术、售后、管理层配置不同机器人或不同知识范围，避免一个机器人访问全部资料。</p>
-          </article>
-        </div>
+            <div>
+              <b>应用</b>
+              <span>知识库 / CRM / 订单 / 市场工作台</span>
+            </div>
+            <div>
+              <b>资源</b>
+              <span>文档 / 客户 / 订单 / 售后记录</span>
+            </div>
+            <div>
+              <b>策略</b>
+              <span>路径权限 / 行权限 / 列权限 / 分享范围</span>
+            </div>
+            <div>
+              <b>审计</b>
+              <span>来源追溯 / 操作留痕 / 异常回查</span>
+            </div>
+          </div>
 
-        <div class="screenshot-pair">
-          <figure>
-            <img src="./assets/screenshots/knowledge-permission-drawer.png" alt="知识库文档级权限控制截图" />
-            <figcaption>知识库支持文档级权限控制，资料访问可按主体和路径授权。</figcaption>
-          </figure>
-          <figure>
-            <img src="./assets/screenshots/knowledge-permission-subjects.png" alt="不同颗粒度组织架构权限控制截图" />
-            <figcaption>授权对象覆盖用户、角色、部门、组织单元和虚拟组。</figcaption>
-          </figure>
+          <div class="shot-pair">
+            <figure class="evidence-shot">
+              <img src="./assets/screenshots/knowledge-permission-subjects.png" alt="授权主体类型配置界面" />
+              <figcaption>授权主体覆盖用户、角色、部门、组织单元和虚拟组。</figcaption>
+            </figure>
+            <figure class="evidence-shot">
+              <img src="./assets/screenshots/content-permission-policy.png" alt="行列权限策略配置界面" />
+              <figcaption>行权限与列权限可配置到具体业务对象和字段。</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
-      <section id="loop" class="section">
-        <div class="section-head">
-          <p class="eyebrow">业务闭环</p>
+      <section id="slide-06" class="slide" data-slide="06">
+        <div class="slide-head">
+          <p>销售到交付闭环</p>
           <h2>从市场线索到订单交付，再回到知识沉淀</h2>
-          <p>
-            Trio 不急于替代现有 CRM 和用友订单系统，而是先连接关键事实，
-            让销售、技术、交付、售后看到同一个客户上下文。
-          </p>
+          <span>先连接现有 CRM 和订单系统，再逐步形成统一客户上下文。</span>
         </div>
 
-        <div class="business-loop refined-loop" aria-label="销售到交付业务闭环">
-          <div><span>01</span>公开线索</div>
-          <div><span>02</span>CRM 商机</div>
-          <div><span>03</span>产品选型</div>
-          <div><span>04</span>报价订单</div>
-          <div><span>05</span>交付安装</div>
-          <div><span>06</span>售后问题</div>
-          <div><span>07</span>知识沉淀</div>
-          <div><span>08</span>市场复用</div>
-        </div>
-
-        <div class="split low">
-          <div class="section-copy">
-            <h3>CRM 与订单系统连通</h3>
-            <p>
-              短期通过接口、导出或数据库边界接入现有 CRM 和订单系统。
-              客户、商机、订单、交付状态和售后问题进入统一对象工作区后，
-              销售使用系统才有真实动力。
-            </p>
-          </div>
-          <div class="section-copy">
-            <h3>合规线索采集与分配</h3>
-            <p>
-              在合法合规前提下，通过 RPA 辅助采集公开客户线索，完成清洗去重、
-              客户画像和销售分配，分配规则可结合品类、区域和销售承接能力配置。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="market" class="section split">
-        <div class="section-copy">
-          <p class="eyebrow">市场侧</p>
-          <h2>基于统一知识源持续输出内容</h2>
-          <p>
-            市场侧的核心不是单次官网改版，而是建立可持续生产内容的机制。
-            官网、产品手册、展会材料、公众号、短视频脚本和销售话术都应基于同一套最新产品知识。
-          </p>
-        </div>
-        <div class="content-wheel refined-wheel">
-          <div class="wheel-center">统一知识源</div>
-          <span>官网</span>
-          <span>产品手册</span>
-          <span>展会材料</span>
-          <span>公众号</span>
-          <span>销售话术</span>
-          <span>客户案例</span>
-        </div>
-      </section>
-
-      <section id="architecture" class="section">
-        <div class="section-head">
-          <p class="eyebrow">底层架构</p>
-          <h2>功能应用化，可插拔、可扩展、可持续迭代</h2>
-          <p>
-            Trio 不是一次性定制项目，而是一套由底层引擎、平台套件和场景应用组成的企业应用平台。
-          </p>
-        </div>
-
-        <div class="architecture stack-diagram" aria-label="Trio 三层架构">
-          <div class="stack-layer scenario-layer">
-            <div>
-              <strong>场景应用层</strong>
-              <p>按业务场景持续扩展</p>
-            </div>
-            <span>知识库</span>
-            <span>问答机器人</span>
-            <span>CRM 连通</span>
+        <div class="deal-flow" aria-label="销售到交付流程">
+          <div class="deal-track">
+            <span>市场线索</span>
+            <span>CRM 商机</span>
+            <span>产品选型</span>
             <span>订单交付</span>
-            <span>市场工作台</span>
+            <span>售后反馈</span>
           </div>
-          <div class="stack-layer suite-layer">
-            <div>
+          <div class="deal-core">
+            <small>可信链路</small>
+            <strong>客户上下文持续流转</strong>
+            <p>每一次咨询、报价、交付和售后反馈都能回到统一事实源。</p>
+          </div>
+          <div class="deal-panels">
+            <article>
+              <b>Sales</b>
+              <h3>销售不再反复找资料</h3>
+              <p>基于产品知识和历史问答，快速回答选型、参数、交期和案例问题。</p>
+            </article>
+            <article>
+              <b>Delivery</b>
+              <h3>交付不再丢失上下文</h3>
+              <p>订单状态、安装问题和验收反馈进入同一条客户记录。</p>
+            </article>
+            <article>
+              <b>Knowledge</b>
+              <h3>问题沉淀为新知识</h3>
+              <p>高频咨询、异常工况和售后处理持续反哺知识库和市场内容。</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="two-up compact">
+          <article>
+            <h3>短期：连接现有系统</h3>
+            <p>通过接口、导出或数据库边界接入 CRM 和订单系统，先让销售、订单、交付状态出现在同一上下文中。</p>
+          </article>
+          <article>
+            <h3>长期：沉淀业务操作系统</h3>
+            <p>当知识、客户、订单、交付和售后形成稳定事实链路后，再判断哪些能力迁入 Trio 原生应用。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="slide-07" class="slide" data-slide="07">
+        <div class="slide-head">
+          <p>平台架构</p>
+          <h2>功能应用化，可插拔、可扩展、可持续迭代</h2>
+          <span>不是一次性定制项目，而是由底层引擎、平台套件和场景应用组成的企业应用平台。</span>
+        </div>
+
+        <div class="architecture-board">
+          <div class="arch-row scenario">
+            <header>
+              <strong>场景应用层</strong>
+              <small>按科晶业务逐步扩展</small>
+            </header>
+            <span>知识库</span><span>问答机器人</span><span>CRM 连通</span><span>订单交付</span><span>市场工作台</span>
+          </div>
+          <div class="arch-row suite">
+            <header>
               <strong>平台套件层</strong>
-              <p>企业级治理与协作能力</p>
-            </div>
-            <span>身份</span>
-            <span>组织</span>
-            <span>权限</span>
-            <span>通知</span>
-            <span>连接器</span>
-            <span>审计</span>
+              <small>企业级治理能力</small>
+            </header>
+            <span>身份</span><span>组织</span><span>权限</span><span>通知</span><span>连接器</span><span>审计</span>
           </div>
-          <div class="stack-layer engine-layer">
-            <div>
+          <div class="arch-row engine">
+            <header>
               <strong>底层引擎层</strong>
-              <p>可组合、可复用的能力基座</p>
-            </div>
-            <span>对象工作区</span>
-            <span>文档</span>
-            <span>流程</span>
-            <span>Agent</span>
-            <span>可视化</span>
+              <small>可组合、可复用</small>
+            </header>
+            <span>对象工作区</span><span>文档</span><span>流程</span><span>Agent</span><span>可视化</span>
           </div>
-          <aside class="stack-aside">
+          <aside>
             <b>应用化架构</b>
-            <p>能力以应用形式启用，按场景扩展，不把业务逻辑锁死在一次性项目中。</p>
+            <p>能力以应用形式启用，按场景扩展，不把业务锁死在一次性项目中。</p>
           </aside>
         </div>
 
-        <figure class="wide-shot">
-          <img src="./assets/screenshots/app-management.png" alt="Trio 应用管理界面截图" />
+        <figure class="evidence-shot wide">
+          <img src="./assets/screenshots/app-management.png" alt="Trio 应用管理界面" />
           <figcaption>应用管理体现功能应用化：底座能力与业务应用可按需启用、扩展和迭代。</figcaption>
         </figure>
       </section>
 
-      <section id="collection" class="section">
-        <div class="section-head">
-          <p class="eyebrow">对象工作区引擎</p>
+      <section id="slide-08" class="slide" data-slide="08">
+        <div class="slide-head">
+          <p>对象工作区引擎</p>
           <h2>比轻量多维表格更完整的企业级对象管理</h2>
-          <p>
-            CollectionEngine 吸收多维表格的对象工作区体验，同时补齐企业系统必需的权限、导入、动态视图、筛选和功能扩展能力。
-          </p>
+          <span>保留多视图和筛选体验，同时补齐权限、导入、审计和功能扩展边界。</span>
         </div>
 
-        <div class="screenshot-grid">
-          <figure class="large">
-            <img src="./assets/screenshots/collection-workspace.png" alt="CollectionEngine 对象工作区截图" />
-            <figcaption>通用对象工作区：列表、视图、搜索、筛选、排序、导入、权限入口统一承载。</figcaption>
+        <div class="workspace-board">
+          <figure class="evidence-shot wide">
+            <img src="./assets/screenshots/collection-workspace.png" alt="CollectionEngine 对象工作区界面" />
+            <figcaption>对象工作区统一承载列表、视图、筛选、排序、导入、权限和内容操作。</figcaption>
           </figure>
-          <figure>
-            <img src="./assets/screenshots/dynamic-view.png" alt="动态视图截图" />
-            <figcaption>动态视图：保存当前筛选、分组、排序和字段配置。</figcaption>
-          </figure>
-          <figure>
-            <img src="./assets/screenshots/filter-builder.png" alt="筛选器截图" />
-            <figcaption>灵活筛选器：支持条件和条件组，适配复杂对象管理。</figcaption>
-          </figure>
-          <figure>
-            <img src="./assets/screenshots/import-flow.png" alt="批量导入截图" />
-            <figcaption>批量导入：上传、预检、入库、结果四步，避免脏数据直接写入。</figcaption>
-          </figure>
-          <figure>
-            <img src="./assets/screenshots/content-permission-policy.png" alt="行列权限策略截图" />
-            <figcaption>内容权限：行权限、列权限和多主体策略统一配置。</figcaption>
-          </figure>
+          <div class="workspace-mini">
+            <figure class="evidence-shot">
+              <img src="./assets/screenshots/dynamic-view.png" alt="动态视图配置界面" />
+              <figcaption>动态视图</figcaption>
+            </figure>
+            <figure class="evidence-shot">
+              <img src="./assets/screenshots/filter-builder.png" alt="筛选器界面" />
+              <figcaption>筛选器</figcaption>
+            </figure>
+            <figure class="evidence-shot">
+              <img src="./assets/screenshots/import-flow.png" alt="批量导入流程界面" />
+              <figcaption>批量导入预检</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
-      <section id="evidence" class="section">
-        <div class="section-head">
-          <p class="eyebrow">平台能力</p>
-          <h2>组织权限与通知策略</h2>
-          <p>
-            企业级协作平台需要同时覆盖组织权限治理和消息触达策略，
-            让资料、流程和提醒都在可控边界内运行。
-          </p>
-        </div>
-
-        <div class="evidence-grid">
-          <figure>
-            <img src="./assets/screenshots/org-permission-workspace.png" alt="组织权限工作区截图" />
-            <figcaption>组织、成员、角色、虚拟组和权限组形成统一治理入口。</figcaption>
-          </figure>
-          <figure>
-            <img src="./assets/screenshots/notification-rules.png" alt="通知中心规则与模板截图" />
-            <figcaption>通知中心支持事件组、模板、路由策略、可靠性策略、来源和收件人目标。</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="compare" class="section">
-        <div class="section-head">
-          <p class="eyebrow">差异化</p>
+      <section id="slide-09" class="slide" data-slide="09">
+        <div class="slide-head">
+          <p>差异化判断</p>
           <h2>不是传统定制，也不是多维表格</h2>
+          <span>Trio 的价值在于持续演进的企业应用底座，而不是临时表格或一次性项目。</span>
         </div>
 
-        <div class="comparison">
-          <div class="comparison-row header">
-            <span>维度</span>
-            <span>传统定制</span>
-            <span>多维表格</span>
-            <span>Trio</span>
+        <div class="comparison-board">
+          <div class="comparison-row head">
+            <span>维度</span><span>传统深度定制</span><span>多维表格</span><span>Trio</span>
           </div>
           <div class="comparison-row">
-            <span>适用阶段</span>
-            <span>单点项目</span>
-            <span>轻量协作</span>
-            <span>持续平台化</span>
+            <span>适用阶段</span><span>单点项目</span><span>轻量记录协作</span><span>持续平台化</span>
           </div>
           <div class="comparison-row">
-            <span>权限</span>
-            <span>项目内实现</span>
-            <span>表级 / 字段级为主</span>
-            <span>身份、组织、应用、资源统一治理</span>
+            <span>权限</span><span>项目内实现</span><span>表级/字段级为主</span><span>身份、组织、应用、资源统一治理</span>
           </div>
           <div class="comparison-row">
-            <span>流程</span>
-            <span>定制开发</span>
-            <span>简单自动化</span>
-            <span>流程引擎 + 通知 + 审计</span>
+            <span>流程</span><span>定制开发</span><span>简单自动化</span><span>流程引擎 + 通知 + 审计</span>
           </div>
           <div class="comparison-row">
-            <span>智能助手</span>
-            <span>难以统一约束</span>
-            <span>依赖局部插件</span>
-            <span>在权限边界内协作</span>
+            <span>智能助手</span><span>难以统一约束</span><span>依赖局部插件</span><span>在权限边界内协作</span>
           </div>
           <div class="comparison-row">
-            <span>迭代</span>
-            <span>周期长、成本高</span>
-            <span>容易失控</span>
-            <span>应用化扩展，持续演进</span>
+            <span>迭代</span><span>周期长、成本高</span><span>容易失控</span><span>应用化扩展，持续演进</span>
           </div>
         </div>
       </section>
 
-      <section id="roadmap" class="section">
-        <div class="section-head">
-          <p class="eyebrow">落地路线</p>
+      <section id="slide-10" class="slide" data-slide="10">
+        <div class="slide-head">
+          <p>落地路线</p>
           <h2>先小闭环，再扩展全链路</h2>
+          <span>第一阶段必须快速见效，同时为后续 CRM、订单、交付和市场侧扩展预留底座。</span>
         </div>
 
-        <div class="roadmap">
+        <div class="roadmap-board">
           <article>
-            <span>阶段一</span>
+            <b>阶段一</b>
             <h3>知识库与问答试点</h3>
             <p>整理产品资料、FAQ、技术文档、售后案例和高频问答，建立销售/技术/售后可用机器人。</p>
           </article>
           <article>
-            <span>阶段二</span>
+            <b>阶段二</b>
             <h3>权限模型与钉钉入口</h3>
             <p>配置团队、角色、知识范围和机器人入口，完成安全边界与使用场景验证。</p>
           </article>
           <article>
-            <span>阶段三</span>
+            <b>阶段三</b>
             <h3>CRM / 订单连通</h3>
-            <p>连接现有 CRM 和用友订单系统，形成客户、商机、订单和交付状态的统一上下文。</p>
+            <p>连接现有 CRM 和订单系统，形成客户、商机、订单和交付状态的统一上下文。</p>
           </article>
           <article>
-            <span>阶段四</span>
+            <b>阶段四</b>
             <h3>销售交付与市场增长</h3>
             <p>扩展客户交付、售后知识沉淀、市场内容工作台和合规线索采集分配。</p>
           </article>
         </div>
-      </section>
 
-      <section id="requirements" class="section">
-        <div class="section-head">
-          <p class="eyebrow">启动准备</p>
-          <h2>需要科晶配合的资料与权限</h2>
+        <div class="requirements-strip">
+          <span>产品资料</span>
+          <span>历史问答</span>
+          <span>系统字段/API</span>
+          <span>权限规则</span>
+          <span>市场目标</span>
+          <span>部署偏好</span>
         </div>
-        <div class="requirement-grid">
-          <article>
-            <h3>知识资料</h3>
-            <p>产品手册、参数表、选型指南、技术文章、培训资料、维修案例、FAQ、客户案例。</p>
-          </article>
-          <article>
-            <h3>历史问答</h3>
-            <p>钉钉群高频问答、人工整理 Top 问题、专家访谈记录。聊天记录能力以企业授权和钉钉开放能力核验为准。</p>
-          </article>
-          <article>
-            <h3>系统边界</h3>
-            <p>CRM、用友订单系统字段、导出能力、接口能力、数据库边界和现有数据质量情况。</p>
-          </article>
-          <article>
-            <h3>权限规则</h3>
-            <p>销售、技术、售后、市场、管理层可访问的资料范围和敏感资料边界。</p>
-          </article>
-          <article>
-            <h3>市场目标</h3>
-            <p>官网改造方向、优先产品线、目标客户行业、竞品参考和现有市场内容。</p>
-          </article>
-          <article>
-            <h3>部署偏好</h3>
-            <p>云服务器、内网服务器、混合部署，以及未来是否考虑私有化模型。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section closing">
-        <p class="eyebrow">收束</p>
-        <h2>先建立可信知识源，再接入智能助手</h2>
-        <p>
-          Trio 第一阶段帮助科晶解决产品知识沉淀和内部高频问答问题。
-          在此基础上，逐步连接 CRM、订单、交付、售后和市场内容，形成可持续演进的企业协作系统。
-        </p>
       </section>
     </main>
+
+    <aside class="progress-rail" aria-label="简报进度">
+      <span data-progress="01"></span>
+      <span data-progress="02"></span>
+      <span data-progress="03"></span>
+      <span data-progress="04"></span>
+      <span data-progress="05"></span>
+      <span data-progress="06"></span>
+      <span data-progress="07"></span>
+      <span data-progress="08"></span>
+      <span data-progress="09"></span>
+      <span data-progress="10"></span>
+    </aside>
 
     <script src="./assets/vendor/gsap.min.js"></script>
     <script src="./script.js"></script>
